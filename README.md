@@ -29,43 +29,5 @@
         <img src="YOUR_IMAGE_URL_1_HERE" alt="System Developer Level 3 Certificate" width="100%">
       </details>
     </td>
-    <!-- Certificate 2 -->
-    <td width="50%" valign="top">
-      <h3>⚙️ Software Development Concepts & Testing with Python</h3>
-      <p><b>Professional Certificate — Coursera</b><br>
-      <i>Software Engineering · Testing · Python · Agile Practices</i></p>
-      <p>🗓️ July 2026 · Credential ID: <code>aan9ylqajs</code></p>
-      <details>
-        <summary><b>🔍 View Certificate</b></summary>
-        <br>
-        <img src="YOUR_IMAGE_URL_2_HERE" alt="Software Development Concepts Certificate" width="100%">
-      </details>
-    </td>
-  </tr>
-  <tr>
-    <!-- Certificate 3 -->
-    <td width="50%" valign="top">
-      <h3>⚡ Generative AI in Software Development</h3>
-      <p><b>Professional Certificate — Coursera</b><br>
-      <i>Generative AI · LLMs · AI-Assisted Development</i></p>
-      <p>🗓️ July 2026 · Credential ID: <code>mfcjcexhcx</code></p>
-      <details>
-        <summary><b>🔍 View Certificate</b></summary>
-        <br>
-        <img src="YOUR_IMAGE_URL_3_HERE" alt="Generative AI Certificate" width="100%">
-      </details>
-    </td>
-    <!-- Certificate 4 -->
-    <td width="50%" valign="top">
-      <h3>🏆 Super AI Engineer Season 5 — Innovator Level</h3>
-      <p><b>Super AI Engineer Development Program 2025</b><br>
-      <i>National AI Development Program — Advanced Track</i></p>
-      <p>🗓️ 2025</p>
-      <details>
-        <summary><b>🔍 View Certificate</b></summary>
-        <br>
-        <img src="YOUR_IMAGE_URL_4_HERE" alt="Super AI Engineer Certificate" width="100%">
-      </details>
-    </td>
   </tr>
 </table>
