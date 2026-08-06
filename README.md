@@ -30,9 +30,7 @@
   <a href="mailto:your.email@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://facebook.com/YOUR_FACEBOOK" target="_blank">
+  <a href="https://www.facebook.com/khun.tn.dwy.th.lng.thay.dwy.w/?locale=th_TH" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
 </p>
-
----
