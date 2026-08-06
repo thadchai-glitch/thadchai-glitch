@@ -1,10 +1,10 @@
 # Hi there! I'm Thatchai Sudsakorn
-### Frontend Developer & UI Enthusiast
+### Frontend Developer 
 
 ![Header Banner](https://capsule-render.vercel.app/api?type=waving&color=0:00F2FE,100:4FACFE&height=180&section=header&text=Building%20Beautiful%20Web%20Experiences&fontSize=30&fontColor=ffffff)
 
 - 🔭 Currently working on: **ระบบประเมินผลการเรียนรายชั้นปี (Student Evaluation System)**
-- 🎯 Passionate about: **UI/UX Precision, Responsive Design & Web Performance**
+- 🎯 Passionate about: **Frontend Developer**
 
 ---
 
