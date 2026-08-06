@@ -1,4 +1,4 @@
-# Hi there! I'm Thatchai Sudsakorn 👋 
+# Hi there! I'm Thatchai Sudsakorn
 ### Frontend Developer & UI Enthusiast
 
 ![Header Banner](https://capsule-render.vercel.app/api?type=waving&color=0:00F2FE,100:4FACFE&height=180&section=header&text=Building%20Beautiful%20Web%20Experiences&fontSize=30&fontColor=ffffff)
