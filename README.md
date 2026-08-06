@@ -27,8 +27,8 @@
         <summary><b>🔍 View Certificate</b></summary>
         <br>
         <div style="display: flex;">
-        <img src="CER/professional_1.jpg" alt="System Developer Level 3 Certificate" width="49%">
-        <img src="CER/professional_2.jpg" alt="System Developer Level 3 Certificate" width="49%">
+        <img src="CER/pro0.jpg" alt="System Developer Level 3 Certificate" width="49%">
+        <img src="CER/pro1.jpg" alt="System Developer Level 3 Certificate" width="49%">
         </div>
       </details>
     </td>
