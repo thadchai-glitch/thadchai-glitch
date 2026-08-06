@@ -26,7 +26,7 @@
       <details>
         <summary><b>🔍 View Certificate</b></summary>
         <br>
-        <img src="YOUR_IMAGE_URL_1_HERE" alt="System Developer Level 3 Certificate" width="100%">
+        <img src="CER" alt="System Developer Level 3 Certificate" width="100%">
       </details>
     </td>
   </tr>
