@@ -10,15 +10,8 @@
 
 ### 🛠 Tech Stack & Tools
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,sass,styledcomponents,figma,git)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,git)](https://skillicons.dev)
 
 ---
 
-### 🚀 Featured Frontend Projects
 
-| Project | Visual Preview | Tech Stack | Links |
-| :--- | :---: | :--- | :--- |
-| **E-Commerce Web App** | <img src="YOUR_IMAGE_OR_GIF_URL" width="220" /> | `Next.js` `Tailwind` `Zustand` | [🌐 Live Demo](https://demo-link.com) • [💻 Code](https://github.com) |
-| **Interactive Dashboard** | <img src="YOUR_IMAGE_OR_GIF_URL" width="220" /> | `React` `TypeScript` `Recharts` | [🌐 Live Demo](https://demo-link.com) • [💻 Code](https://github.com) |
-
----
